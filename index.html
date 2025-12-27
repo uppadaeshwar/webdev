@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>SaaS & IT Solutions Startup | Scalable Digital Products</title>
+    <meta
+      name="description"
+      content="A SaaS and IT startup building scalable, secure, cloud-native digital products for startups and enterprises."
+    />
+    <meta
+      name="keywords"
+      content="SaaS startup, IT services company, software development, cloud solutions, digital transformation"
+    />
+
+    <style>
+      /* ================= DESIGN TOKENS ================= */
+      :root {
+        --primary: #f28c28;
+        --dark: #111827;
+        --muted: #6b7280;
+        --border: #e5e7eb;
+        --bg-light: #f9fafb;
+        --white: #ffffff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      }
+
+      body {
+        background: var(--white);
+        color: var(--dark);
+        line-height: 1.65;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      /* ================= LAYOUT ================= */
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 20px;
+      }
+
+      section {
+        padding: 90px 0;
+      }
+
+      h1 {
+        font-size: 2.8rem;
+        margin-bottom: 18px;
+        letter-spacing: -0.5px;
+      }
+
+      h2 {
+        font-size: 2.1rem;
+        margin-bottom: 20px;
+        letter-spacing: -0.3px;
+      }
+
+      h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+      }
+
+      p {
+        color: var(--muted);
+        max-width: 900px;
+      }
+
+      /* ================= HEADER ================= */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 20px;
+      }
+
+      .logo {
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--primary);
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 32px;
+      }
+
+      nav a {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: var(--muted);
+      }
+
+      nav a:hover {
+        color: var(--dark);
+      }
+
+      .cta-btn {
+        padding: 10px 20px;
+        background: var(--primary);
+        color: var(--white);
+        border-radius: 6px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .cta-btn:hover {
+        background-color: #f28c28;
+      }
+
+      /* ================= FOOTER ================= */
+      footer {
+        background: var(--bg-light);
+        border-top: 1px solid var(--border);
+        padding: 60px 0 30px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 40px;
+      }
+
+      footer h4 {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+        color: var(--dark);
+        letter-spacing: 0.6px;
+      }
+
+      footer ul {
+        list-style: none;
+      }
+
+      footer li {
+        margin-bottom: 10px;
+      }
+
+      footer a {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      footer a:hover {
+        color: var(--primary);
+      }
+
+      .footer-bottom {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      /* ================= RESPONSIVE ================= */
+      @media (max-width: 768px) {
+        nav ul {
+          display: none;
+        }
+
+        h1 {
+          font-size: 2.2rem;
+        }
+
+        h2 {
+          font-size: 1.8rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header>
+      <div class="container nav">
+        <div class="logo">YourStartup</div>
+        <nav>
+          <ul>
+            <li><a href="#">What we do</a></li>
+            <li><a href="#">Who we are</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </nav>
+        <a href="#contact" class="cta-btn">Contact Us</a>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Leadership</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Web development</a></li>
+            <li><a href="#">Cloud Solutions</a></li>
+            <li><a href="#">Data & AI</a></li>
+            <li><a href="#">Cyber Security</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Insights</a></li>
+            <li><a href="#">Blogs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Locations</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 YourStartup. All rights reserved.</div>
+    </footer>
+  </body>
+</html>
